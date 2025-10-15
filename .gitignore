@@ -1,0 +1,15 @@
+# Python cache folders
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary or system files
+*.log
+.DS_Store
